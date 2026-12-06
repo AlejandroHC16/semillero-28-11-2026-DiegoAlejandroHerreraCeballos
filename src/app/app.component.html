@@ -1,0 +1,45 @@
+
+<main [style.--color-fondo]="colorFondo">
+
+  <h1>Hola, mi nombre es: Diego Alejandro Herrera Ceballos</h1>
+
+  <!-- Ejercicio 2: Binding bidireccional -->
+  <h2>Editar título</h2>
+
+  <input
+    type="text"
+    [(ngModel)]="titulo"
+    placeholder="Escribe un nuevo título">
+
+  <p>{{ titulo }}</p>
+
+  <!-- Ejercicio 4: Contador y reinicio -->
+  <h2>Contador: {{ contador() }}</h2>
+
+  <button (click)="incrementar()">
+    Incrementar desde el padre
+  </button>
+
+  <button (click)="reiniciar()">
+    Reiniciar contador
+  </button>
+
+  <!-- Comunicación padre hacia hijo e hijo hacia padre -->
+  <app-saludo
+    [contador]="contador()"
+    (incrementar)="incrementar()">
+  </app-saludo>
+
+  <!-- Ejercicio 3: Lista de elementos -->
+  <app-lista [elementos]="lista"></app-lista>
+
+  <!-- Ejercicio 5: Cambiar color -->
+  <button (click)="cambiarColor()">
+    Cambiar color de fondo
+  </button>
+
+  @if (contador() >= 3) {
+    <p>🎉 ¡Has hecho clic 3 veces o más!</p>
+  }
+
+</main>

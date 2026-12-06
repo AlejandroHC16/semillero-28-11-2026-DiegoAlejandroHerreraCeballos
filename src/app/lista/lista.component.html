@@ -1,0 +1,17 @@
+
+<section>
+  <h2>📋 Mi lista de objetivos</h2>
+
+  @if (elementos.length > 0) {
+
+    <ul>
+      @for (elemento of elementos; track $index) {
+        <li>{{ elemento }}</li>
+      }
+    </ul>
+
+  } @else {
+    <p>No hay elementos registrados.</p>
+  }
+
+</section>

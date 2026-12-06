@@ -1,0 +1,16 @@
+
+section {
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff3e0;
+  border-radius: 8px;
+  text-align: left;
+}
+
+h2 {
+  color: #e65100;
+}
+
+li {
+  margin-bottom: 8px;
+}
